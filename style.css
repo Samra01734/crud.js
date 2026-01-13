@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+table {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+td {
+  padding: 15px;
+  vertical-align: top;
+}
+
+label {
+  font-weight: 600;
+  color: #333;
+}
+
+input[type="text"] {
+  width: 230px;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #2a5298;
+}
+
+.form-action-buttons {
+  margin-top: 15px;
+}
+
+input[type="submit"] {
+  background: #2a5298;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+  background: #1e3c72;
+}
+
+/* Table */
+.list {
+  border-collapse: collapse;
+}
+
+.list th,
+.list td {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.list th {
+  background: #2a5298;
+  color: white;
+}
+
+button {
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+button.edit {
+  background: #28a745;
+  color: white;
+}
+
+button.delete {
+  background: #dc3545;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.85;
+}
